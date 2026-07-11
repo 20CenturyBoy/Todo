@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="index.js" type="module" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <i class="fas fa-check-double"></i>
+        <h1 class="page-name">Todo List</h1>
+      </div>
+      <button class="button-open-nav" id="button-open-nav">
+        <i class="fas fa-bars"></i>
+      </button>
+    </header>
+    <main class="main">
+      <nav class="nav" id="nav">
+        <!-- Default projects -->
+        <div class="project-preview"><div id="add_task_general">+ Add task</div></div>
+        <div class="default-projects-list">
+          <button class="button-default-project" id="home_button">
+            <i class="fas fa-inbox"></i>
+            Home
+          </button>
+          <button class="button-default-project" id="today_button">
+            <i class="fas fa-calendar-day"></i>
+            Today
+          </button>
+          <button class="button-default-project" id="this_week_button">
+            <i class="fas fa-calendar-week"></i>
+            This week
+          </button>
+        </div>
+        <!-- User projects -->
+        <h1 class="projects-title">Projects</h1>
+        <div class="projects-list" id="projects-list"></div>
+        <button class="button-add-project" id="add_project_button">
+          <i class="fas fa-plus"></i>
+          Add Project
+        </button>
+        <div class="add-project-popup" id="add-project-popup">
+          <input
+            class="input-add-project-popup"
+            id="input-add-project-popup"
+            type="text"
+          />
+          <div class="add-project-popup-buttons">
+            <button
+              id="add_project_button"
+            >
+              Add
+            </button>
+            <button
+              class="button-cancel-project-popup"
+              id="button-cancel-project-popup"
+            >
+              Cancel
+            </button>
+          </div>
+        </div>
+      </nav>
+      <div  id="screencontent">
+      <!-- Tasks -->
+    </main>
+  </body>
+</html>
